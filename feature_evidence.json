@@ -1,0 +1,154 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-multi-page-react-application-with-five-pages-home-ai-risk-engine-fleet-owner-dashboard-investor-and-contact-implement-client-side-routing-between-all-pages-with-a-persistent-top-navigation-bar-showing-the-freightflow-capital-logo-and-links-to-all-pages",
+      "featureTitle": "Create a multi-page React application with five pages: Home, AI Risk Engine, Fleet Owner Dashboard, Investor, and Contact. Implement client-side routing between all pages with a persistent top navigation bar showing the FreightFlow Capital logo and links to all pages.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/layout/Footer.tsx",
+        "frontend/src/components/layout/Navigation.tsx",
+        "frontend/src/pages/AIRiskEngine.tsx",
+        "frontend/src/pages/Contact.tsx",
+        "frontend/src/pages/FleetDashboard.tsx",
+        "frontend/src/pages/Home.tsx",
+        "frontend/src/pages/Investor.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-home-page-with-the-following-sections-in-order-1-hero-section-with-headline-ai-powered-working-capital-for-india-s-logistics-backbone-subtext-about-instant-liquidity-against-verified-corporate-invoices-using-ai-driven-underwriting-and-two-cta-buttons-get-instant-liquidity-and-become-an-investor-2-problem-section-explaining-that-small-fleet-owners-face-60-90-day-corporate-payment-delays-and-that-operational-costs-like-diesel-tolls-and-wages-require-immediate-cash-3-solution-flow-section-displaying-a-horizontal-visual-flow-upload-invoice-ai-validation-instant-disbursal-settlement-4-ai-risk-intelligence-section-showing-a-vertical-flow-diagram-with-three-layers-data-layer-ml-processing-layer-dynamic-credit-score-with-explanatory-cards-for-fastag-activity-fuel-purchase-tracking-gps-route-verification-invoice-payer-validation-and-payment-delay-prediction-5-unit-economics-section-clearly-illustrating-the-5-3-2-model-5-platform-fee-3-investor-yield-2-platform-net-margin-using-a-visual-card-layout",
+      "featureTitle": "Build the Home page with the following sections in order: (1) Hero section with headline 'AI-Powered Working Capital for India's Logistics Backbone', subtext about instant liquidity against verified corporate invoices using AI-driven underwriting, and two CTA buttons: 'Get Instant Liquidity' and 'Become an Investor'. (2) Problem section explaining that small fleet owners face 60–90 day corporate payment delays and that operational costs like diesel, tolls, and wages require immediate cash. (3) Solution Flow section displaying a horizontal visual flow: Upload Invoice → AI Validation → Instant Disbursal → Settlement. (4) AI Risk Intelligence section showing a vertical flow diagram with three layers: Data Layer → ML Processing Layer → Dynamic Credit Score, with explanatory cards for FASTag activity, Fuel purchase tracking, GPS route verification, Invoice–payer validation, and Payment delay prediction. (5) Unit Economics section clearly illustrating the 5-3-2 model: 5% platform fee, 3% investor yield, 2% platform net margin, using a visual card layout.",
+      "files": [
+        "frontend/src/components/home/AIRiskSection.tsx",
+        "frontend/src/components/home/HeroSection.tsx",
+        "frontend/src/components/home/ProblemSection.tsx",
+        "frontend/src/components/home/SolutionFlowSection.tsx",
+        "frontend/src/components/home/UnitEconomicsSection.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-ai-risk-engine-page-with-1-a-hero-header-section-explaining-the-ai-powered-underwriting-system-2-a-data-ingestion-pipeline-visual-showing-sources-fastag-fuel-gps-gst-invoice-data-flowing-into-the-ml-engine-3-a-real-time-scoring-section-explaining-dynamic-credit-score-calculation-4-cards-or-sections-covering-anomaly-detection-fraud-prevention-logic-and-payment-delay-prediction-model-use-icons-flow-diagrams-and-descriptive-text-to-make-the-page-informative-and-visually-rich",
+      "featureTitle": "Build the AI Risk Engine page with: (1) A hero/header section explaining the AI-powered underwriting system. (2) A data ingestion pipeline visual showing sources: FASTag, Fuel, GPS, GST/Invoice data flowing into the ML engine. (3) A real-time scoring section explaining dynamic credit score calculation. (4) Cards or sections covering anomaly detection, fraud prevention logic, and payment delay prediction model. Use icons, flow diagrams, and descriptive text to make the page informative and visually rich.",
+      "files": [
+        "frontend/src/components/ai-risk/DataPipelineSection.tsx",
+        "frontend/src/components/ai-risk/FraudPreventionSection.tsx",
+        "frontend/src/components/ai-risk/ScoringSection.tsx",
+        "frontend/src/pages/AIRiskEngine.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-fleet-owner-dashboard-as-a-demo-ui-include-1-an-upload-invoice-button-that-triggers-a-simulated-ai-scoring-animation-and-displays-a-randomly-generated-risk-score-0-100-after-a-brief-loading-state-2-a-status-tracker-showing-the-invoice-lifecycle-stages-submitted-approved-disbursed-with-the-current-stage-highlighted-3-a-summary-card-showing-the-active-funded-amount-simulated-static-or-random-value-4-a-transaction-history-table-with-simulated-rows-showing-invoice-id-amount-risk-score-status-and-date-all-data-must-be-simulated-on-the-frontend-with-no-real-backend-calls",
+      "featureTitle": "Build the Fleet Owner Dashboard as a demo UI. Include: (1) An 'Upload Invoice' button that triggers a simulated AI scoring animation and displays a randomly generated risk score (0–100) after a brief loading state. (2) A status tracker showing the invoice lifecycle stages: Submitted → Approved → Disbursed, with the current stage highlighted. (3) A summary card showing the active funded amount (simulated static or random value). (4) A transaction history table with simulated rows showing invoice ID, amount, risk score, status, and date. All data must be simulated on the frontend with no real backend calls.",
+      "files": [
+        "frontend/src/components/dashboard/ActiveFundedCard.tsx",
+        "frontend/src/components/dashboard/StatusTracker.tsx",
+        "frontend/src/components/dashboard/TransactionHistoryTable.tsx",
+        "frontend/src/components/dashboard/UploadInvoiceButton.tsx",
+        "frontend/src/pages/FleetDashboard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-investor-page-with-1-a-listing-section-showing-available-invoice-opportunities-each-displayed-as-a-card-with-invoice-amount-risk-score-expected-yield-12-14-duration-60-90-days-and-an-invest-button-that-triggers-a-simulated-confirmation-state-2-a-portfolio-summary-section-with-cards-showing-total-invested-expected-returns-all-data-is-simulated-on-the-frontend",
+      "featureTitle": "Build the Investor page with: (1) A listing section showing available invoice opportunities, each displayed as a card with: invoice amount, risk score, expected yield (12–14%), duration (60–90 days), and an 'Invest' button that triggers a simulated confirmation state. (2) A portfolio summary section with cards showing: Total Invested, Expected Returns. All data is simulated on the frontend.",
+      "files": [
+        "frontend/src/components/investor/InvoiceListingCard.tsx",
+        "frontend/src/components/investor/PortfolioSummary.tsx",
+        "frontend/src/pages/Investor.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-contact-page-with-a-simple-form-containing-fields-name-company-email-phone-and-message-include-a-submit-button-on-submission-show-a-success-confirmation-message-no-backend-integration-required-form-submission-is-simulated-on-the-frontend",
+      "featureTitle": "Build the Contact page with a simple form containing fields: Name, Company, Email, Phone, and Message. Include a submit button. On submission, show a success confirmation message. No backend integration required; form submission is simulated on the frontend.",
+      "files": [
+        "frontend/src/components/contact/ContactForm.tsx",
+        "frontend/src/pages/Contact.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-consistent-blue-and-white-fintech-visual-theme-across-the-entire-site-use-a-deep-navy-royal-blue-as-the-primary-brand-colour-and-white-as-the-background-use-rounded-cards-with-soft-drop-shadows-throughout-apply-modern-professional-typography-with-clear-visual-hierarchy-include-subtle-smooth-css-animations-fade-ins-slide-ups-on-scroll-or-mount-that-feel-professional-rather-than-flashy-include-a-footer-with-the-freightflow-capital-logo-brief-tagline-and-page-links",
+      "featureTitle": "Apply a consistent blue and white fintech visual theme across the entire site. Use a deep navy/royal blue as the primary brand colour and white as the background. Use rounded cards with soft drop shadows throughout. Apply modern, professional typography with clear visual hierarchy. Include subtle, smooth CSS animations (fade-ins, slide-ups on scroll or mount) that feel professional rather than flashy. Include a footer with the FreightFlow Capital logo, brief tagline, and page links.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

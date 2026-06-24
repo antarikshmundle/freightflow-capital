@@ -1,0 +1,82 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-27T04:28:20.791Z",
+  "summary": "The diff implements a comprehensive multi-page React application for FreightFlow Capital covering all five required pages with routing, navigation, footer, and themed components. The implementation appears to satisfy the vast majority of requirements based on the visible file contents. A few minor details warrant attention but most acceptance criteria are met.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "WhyFreightFlow section added to the Home page as an extra section not specified in the build request",
+      "reason": "REQ-2 specifies exactly five ordered sections for the Home page (Hero, Problem, Solution Flow, AI Risk Intelligence, Unit Economics). A sixth 'Why FreightFlow Capital' section with a live platform metrics panel and feature list was added beyond what was requested.",
+      "evidence": [
+        "frontend/src/components/home/WhyFreightFlowSection.tsx"
+      ]
+    },
+    {
+      "description": "Portfolio summary shows four cards (Total Invested, Expected Returns, Avg. Yield, Active Notes) instead of the two requested",
+      "reason": "REQ-5 specifies the portfolio summary section should contain cards showing Total Invested and Expected Returns only. The implementation adds two extra cards: Avg. Yield and Active Notes.",
+      "evidence": [
+        "frontend/src/components/investor/PortfolioSummary.tsx"
+      ]
+    },
+    {
+      "description": "Status tracker includes interactive demo stage-selector buttons allowing the user to simulate different lifecycle states",
+      "reason": "REQ-4 requests a status tracker showing the invoice lifecycle stages with the current stage highlighted, but does not request interactive simulation buttons for switching stages. The 'Simulate: Submitted/Approved/Disbursed' buttons are an unrequested addition.",
+      "evidence": [
+        "frontend/src/components/dashboard/StatusTracker.tsx"
+      ]
+    },
+    {
+      "description": "Transaction history table includes a Payer column and a Yield column beyond the specified fields",
+      "reason": "REQ-4 specifies the transaction history table should show invoice ID, amount, risk score, status, and date. The implementation adds Payer and Yield columns not mentioned in the spec.",
+      "evidence": [
+        "frontend/src/components/dashboard/TransactionHistoryTable.tsx"
+      ]
+    },
+    {
+      "description": "Active Funded Card includes credit utilisation bar, active invoices count, avg risk score, and next settlement date beyond a simple funded amount",
+      "reason": "REQ-4 specifies only a summary card showing the active funded amount. The implementation substantially expands this into a multi-metric card.",
+      "evidence": [
+        "frontend/src/components/dashboard/ActiveFundedCard.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.78,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/ai-risk/DataPipelineSection.tsx",
+    "frontend/src/components/ai-risk/FraudPreventionSection.tsx",
+    "frontend/src/components/ai-risk/ScoringSection.tsx",
+    "frontend/src/components/contact/ContactForm.tsx",
+    "frontend/src/components/dashboard/ActiveFundedCard.tsx",
+    "frontend/src/components/dashboard/StatusTracker.tsx",
+    "frontend/src/components/dashboard/TransactionHistoryTable.tsx",
+    "frontend/src/components/dashboard/UploadInvoiceButton.tsx",
+    "frontend/src/components/home/AIRiskSection.tsx",
+    "frontend/src/components/home/HeroSection.tsx",
+    "frontend/src/components/home/ProblemSection.tsx",
+    "frontend/src/components/home/SolutionFlowSection.tsx",
+    "frontend/src/components/home/UnitEconomicsSection.tsx",
+    "frontend/src/components/home/WhyFreightFlowSection.tsx",
+    "frontend/src/components/investor/InvoiceListingCard.tsx",
+    "frontend/src/components/investor/PortfolioSummary.tsx",
+    "frontend/src/components/layout/Footer.tsx",
+    "frontend/src/components/layout/Navigation.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/AIRiskEngine.tsx",
+    "frontend/src/pages/Contact.tsx",
+    "frontend/src/pages/FleetDashboard.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/pages/Investor.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

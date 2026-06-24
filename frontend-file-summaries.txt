@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main app component using TanStack Router with five routes (Home, AI Risk Engine, Fleet Dashboard, Investor, Contact) wrapped in a Layout component with Navigation and Footer.",
+  "frontend/src/components/layout/Navigation.tsx": "Responsive top navigation bar using TanStack Router's Link and useRouterState for active link detection, with mobile hamburger menu and CTA button.",
+  "frontend/src/components/layout/Footer.tsx": "Site footer using TanStack Router's Link for internal navigation, displaying brand info, contact details, page links, and caffeine.ai attribution.",
+  "frontend/src/components/home/HeroSection.tsx": "Full-screen hero section using TanStack Router's Link for CTA buttons, with background image, headline, stats, and a floating AI score card.",
+  "frontend/src/components/home/WhyFreightFlowSection.tsx": "\"Why FreightFlow\" section using TanStack Router's Link for CTA buttons, displaying four feature highlights and live platform metrics.",
+  "frontend/src/pages/AIRiskEngine.tsx": "AI Risk Engine page using TanStack Router's Link for the CTA, composing DataPipelineSection, ScoringSection, and FraudPreventionSection components.",
+  "frontend/src/pages/Investor.tsx": "Investor portal page with simulated invoice listings, search filtering, invest-button state management, and portfolio summary using InvoiceListingCard and PortfolioSummary components.",
+  "frontend/src/components/investor/InvoiceListingCard.tsx": "Individual invoice listing card showing payer, amount, risk score, yield, duration, and an Invest button with simulated confirmation state.",
+  "frontend/src/components/investor/PortfolioSummary.tsx": "Portfolio summary section displaying Total Invested, Expected Returns, Average Yield, and Active Notes cards with dynamic values passed as props.",
+  "frontend/src/pages/Contact.tsx": "Contact page with contact information cards and the ContactForm component, using TanStack Router-compatible structure.",
+  "frontend/src/components/contact/ContactForm.tsx": "Contact form with Name, Company, Email, Phone, and Message fields, client-side validation, simulated submission with loading state, and a success confirmation screen."
+}

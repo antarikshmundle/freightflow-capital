@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "FreightFlow Capital — AI-powered logistics invoice financing fintech SaaS website for small fleet owners in India. Modern, minimal, blue-white theme, fully responsive. Frontend-only (React/Next.js), no real backend. Includes Home, AI Risk Engine, Fleet Owner Dashboard (demo), Investor, and Contact pages.",
+  "architectural_notes": [
+    "Frontend-only build using React or Next.js — no real backend or database",
+    "All dashboard and investor data is simulated/mocked on the frontend",
+    "Blue + white fintech theme: rounded cards, soft shadows, modern typography, clean animations",
+    "Fully responsive for mobile and desktop"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Abstract dark navy and electric blue network/data flow illustration representing AI and logistics intelligence, wide landscape format (hero-bg.dim_1600x900.png)\n- Minimalist FreightFlow Capital logo mark — stylised truck or freight wave icon in white on transparent background (logo-icon.dim_200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-multi-page-react-application-with-five-pages-home-ai-risk-engine-fleet-owner-dashboard-investor-and-contact-implement-client-side-routing-between-all-pages-with-a-persistent-top-navigation-bar-showing-the-freightflow-capital-logo-and-links-to-all-pages",
+      "title": "Create a multi-page React application with five pages: Home, AI Risk Engine, Fleet Owner Dashboard, Investor, and Contact. Implement client-side routing between all pages with a persistent top navigation bar showing the FreightFlow Capital logo and links to all pages.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-home-page-with-the-following-sections-in-order-1-hero-section-with-headline-ai-powered-working-capital-for-india-s-logistics-backbone-subtext-about-instant-liquidity-against-verified-corporate-invoices-using-ai-driven-underwriting-and-two-cta-buttons-get-instant-liquidity-and-become-an-investor-2-problem-section-explaining-that-small-fleet-owners-face-60-90-day-corporate-payment-delays-and-that-operational-costs-like-diesel-tolls-and-wages-require-immediate-cash-3-solution-flow-section-displaying-a-horizontal-visual-flow-upload-invoice-ai-validation-instant-disbursal-settlement-4-ai-risk-intelligence-section-showing-a-vertical-flow-diagram-with-three-layers-data-layer-ml-processing-layer-dynamic-credit-score-with-explanatory-cards-for-fastag-activity-fuel-purchase-tracking-gps-route-verification-invoice-payer-validation-and-payment-delay-prediction-5-unit-economics-section-clearly-illustrating-the-5-3-2-model-5-platform-fee-3-investor-yield-2-platform-net-margin-using-a-visual-card-layout",
+      "title": "Build the Home page with the following sections in order: (1) Hero section with headline 'AI-Powered Working Capital for India's Logistics Backbone', subtext about instant liquidity against verified corporate invoices using AI-driven underwriting, and two CTA buttons: 'Get Instant Liquidity' and 'Become an Investor'. (2) Problem section explaining that small fleet owners face 60–90 day corporate payment delays and that operational costs like diesel, tolls, and wages require immediate cash. (3) Solution Flow section displaying a horizontal visual flow: Upload Invoice → AI Validation → Instant Disbursal → Settlement. (4) AI Risk Intelligence section showing a vertical flow diagram with three layers: Data Layer → ML Processing Layer → Dynamic Credit Score, with explanatory cards for FASTag activity, Fuel purchase tracking, GPS route verification, Invoice–payer validation, and Payment delay prediction. (5) Unit Economics section clearly illustrating the 5-3-2 model: 5% platform fee, 3% investor yield, 2% platform net margin, using a visual card layout.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-ai-risk-engine-page-with-1-a-hero-header-section-explaining-the-ai-powered-underwriting-system-2-a-data-ingestion-pipeline-visual-showing-sources-fastag-fuel-gps-gst-invoice-data-flowing-into-the-ml-engine-3-a-real-time-scoring-section-explaining-dynamic-credit-score-calculation-4-cards-or-sections-covering-anomaly-detection-fraud-prevention-logic-and-payment-delay-prediction-model-use-icons-flow-diagrams-and-descriptive-text-to-make-the-page-informative-and-visually-rich",
+      "title": "Build the AI Risk Engine page with: (1) A hero/header section explaining the AI-powered underwriting system. (2) A data ingestion pipeline visual showing sources: FASTag, Fuel, GPS, GST/Invoice data flowing into the ML engine. (3) A real-time scoring section explaining dynamic credit score calculation. (4) Cards or sections covering anomaly detection, fraud prevention logic, and payment delay prediction model. Use icons, flow diagrams, and descriptive text to make the page informative and visually rich.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-fleet-owner-dashboard-as-a-demo-ui-include-1-an-upload-invoice-button-that-triggers-a-simulated-ai-scoring-animation-and-displays-a-randomly-generated-risk-score-0-100-after-a-brief-loading-state-2-a-status-tracker-showing-the-invoice-lifecycle-stages-submitted-approved-disbursed-with-the-current-stage-highlighted-3-a-summary-card-showing-the-active-funded-amount-simulated-static-or-random-value-4-a-transaction-history-table-with-simulated-rows-showing-invoice-id-amount-risk-score-status-and-date-all-data-must-be-simulated-on-the-frontend-with-no-real-backend-calls",
+      "title": "Build the Fleet Owner Dashboard as a demo UI. Include: (1) An 'Upload Invoice' button that triggers a simulated AI scoring animation and displays a randomly generated risk score (0–100) after a brief loading state. (2) A status tracker showing the invoice lifecycle stages: Submitted → Approved → Disbursed, with the current stage highlighted. (3) A summary card showing the active funded amount (simulated static or random value). (4) A transaction history table with simulated rows showing invoice ID, amount, risk score, status, and date. All data must be simulated on the frontend with no real backend calls.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-investor-page-with-1-a-listing-section-showing-available-invoice-opportunities-each-displayed-as-a-card-with-invoice-amount-risk-score-expected-yield-12-14-duration-60-90-days-and-an-invest-button-that-triggers-a-simulated-confirmation-state-2-a-portfolio-summary-section-with-cards-showing-total-invested-expected-returns-all-data-is-simulated-on-the-frontend",
+      "title": "Build the Investor page with: (1) A listing section showing available invoice opportunities, each displayed as a card with: invoice amount, risk score, expected yield (12–14%), duration (60–90 days), and an 'Invest' button that triggers a simulated confirmation state. (2) A portfolio summary section with cards showing: Total Invested, Expected Returns. All data is simulated on the frontend.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-contact-page-with-a-simple-form-containing-fields-name-company-email-phone-and-message-include-a-submit-button-on-submission-show-a-success-confirmation-message-no-backend-integration-required-form-submission-is-simulated-on-the-frontend",
+      "title": "Build the Contact page with a simple form containing fields: Name, Company, Email, Phone, and Message. Include a submit button. On submission, show a success confirmation message. No backend integration required; form submission is simulated on the frontend.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-consistent-blue-and-white-fintech-visual-theme-across-the-entire-site-use-a-deep-navy-royal-blue-as-the-primary-brand-colour-and-white-as-the-background-use-rounded-cards-with-soft-drop-shadows-throughout-apply-modern-professional-typography-with-clear-visual-hierarchy-include-subtle-smooth-css-animations-fade-ins-slide-ups-on-scroll-or-mount-that-feel-professional-rather-than-flashy-include-a-footer-with-the-freightflow-capital-logo-brief-tagline-and-page-links",
+      "title": "Apply a consistent blue and white fintech visual theme across the entire site. Use a deep navy/royal blue as the primary brand colour and white as the background. Use rounded cards with soft drop shadows throughout. Apply modern, professional typography with clear visual hierarchy. Include subtle, smooth CSS animations (fade-ins, slide-ups on scroll or mount) that feel professional rather than flashy. Include a footer with the FreightFlow Capital logo, brief tagline, and page links.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Home page with Hero, Problem, Solution Flow, AI Risk Intelligence, Unit Economics sections and CTA buttons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "AI Risk Engine page with data ingestion pipeline, scoring flow diagram, anomaly detection and fraud prevention explanation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Fleet Owner Dashboard demo UI: invoice upload simulation, AI risk score, status tracker, transaction history table, active funded amount card",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Investor page: available invoice listings with risk score, yield, duration, invest button simulation, and portfolio summary",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Contact page with Name, Company, Email, Phone, Message form",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "FreightFlow Capital",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

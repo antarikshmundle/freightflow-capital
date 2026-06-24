@@ -1,0 +1,200 @@
+{
+  "kind": "build_request",
+  "title": "FreightFlow Capital — AI-Powered Fintech Website",
+  "projectName": "FreightFlow Capital",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a multi-page React application with five pages: Home, AI Risk Engine, Fleet Owner Dashboard, Investor, and Contact. Implement client-side routing between all pages with a persistent top navigation bar showing the FreightFlow Capital logo and links to all pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Required Pages: Home Page, AI Risk Engine Page, Fleet Owner Dashboard (Demo UI Only), Investor Page, Contact Page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation bar is present on all pages with logo and page links",
+        "All five pages are accessible via navigation",
+        "Active page is visually highlighted in the nav",
+        "Navigation is fully responsive with a hamburger menu on mobile"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build the Home page with the following sections in order: (1) Hero section with headline 'AI-Powered Working Capital for India's Logistics Backbone', subtext about instant liquidity against verified corporate invoices using AI-driven underwriting, and two CTA buttons: 'Get Instant Liquidity' and 'Become an Investor'. (2) Problem section explaining that small fleet owners face 60–90 day corporate payment delays and that operational costs like diesel, tolls, and wages require immediate cash. (3) Solution Flow section displaying a horizontal visual flow: Upload Invoice → AI Validation → Instant Disbursal → Settlement. (4) AI Risk Intelligence section showing a vertical flow diagram with three layers: Data Layer → ML Processing Layer → Dynamic Credit Score, with explanatory cards for FASTag activity, Fuel purchase tracking, GPS route verification, Invoice–payer validation, and Payment delay prediction. (5) Unit Economics section clearly illustrating the 5-3-2 model: 5% platform fee, 3% investor yield, 2% platform net margin, using a visual card layout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "HOME PAGE STRUCTURE",
+          "Hero Section",
+          "Problem Section",
+          "Solution Flow Section",
+          "AI Risk Intelligence Section",
+          "Unit Economics Section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays correct headline, subtext, and both CTA buttons",
+        "Problem section is present with content about 60–90 day payment delays",
+        "Solution flow is displayed as a stepped visual sequence with four stages",
+        "AI Risk Intelligence section shows a three-layer vertical flow diagram",
+        "Five data input cards are shown under the AI Risk section",
+        "Unit Economics section visually displays the 5-3-2 model with three cards",
+        "All sections are responsive and render correctly on mobile"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build the AI Risk Engine page with: (1) A hero/header section explaining the AI-powered underwriting system. (2) A data ingestion pipeline visual showing sources: FASTag, Fuel, GPS, GST/Invoice data flowing into the ML engine. (3) A real-time scoring section explaining dynamic credit score calculation. (4) Cards or sections covering anomaly detection, fraud prevention logic, and payment delay prediction model. Use icons, flow diagrams, and descriptive text to make the page informative and visually rich.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "AI Risk Engine Page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page has a clear header and purpose statement",
+        "Data ingestion pipeline is visualised as a flow or diagram",
+        "Sections for anomaly detection, fraud prevention, and delay prediction are present",
+        "Page is responsive"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build the Fleet Owner Dashboard as a demo UI. Include: (1) An 'Upload Invoice' button that triggers a simulated AI scoring animation and displays a randomly generated risk score (0–100) after a brief loading state. (2) A status tracker showing the invoice lifecycle stages: Submitted → Approved → Disbursed, with the current stage highlighted. (3) A summary card showing the active funded amount (simulated static or random value). (4) A transaction history table with simulated rows showing invoice ID, amount, risk score, status, and date. All data must be simulated on the frontend with no real backend calls.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "FLEET OWNER DASHBOARD (Demo UI Only)",
+          "Upload Invoice button",
+          "Display simulated AI Risk Score",
+          "Status tracker",
+          "Transaction history table",
+          "Active funded amount card",
+          "No real backend required. Simulate all data."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Upload Invoice button is present and triggers a simulated scoring flow",
+        "A risk score (0–100) is displayed after the simulation with an animation",
+        "Status tracker shows three stages with the active stage highlighted",
+        "Active funded amount card displays a simulated value",
+        "Transaction history table renders at least five simulated rows",
+        "Dashboard layout is responsive"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Build the Investor page with: (1) A listing section showing available invoice opportunities, each displayed as a card with: invoice amount, risk score, expected yield (12–14%), duration (60–90 days), and an 'Invest' button that triggers a simulated confirmation state. (2) A portfolio summary section with cards showing: Total Invested, Expected Returns. All data is simulated on the frontend.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "INVESTOR PAGE",
+          "Available invoice listings",
+          "Risk score",
+          "Expected yield (12–14%)",
+          "Duration (60–90 days)",
+          "Invest button (UI simulation only)",
+          "portfolio summary section",
+          "Total Invested",
+          "Expected Returns"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least four simulated invoice listing cards are displayed",
+        "Each card shows amount, risk score, yield percentage, duration, and an Invest button",
+        "Invest button shows a simulated confirmation or 'Invested' state on click",
+        "Portfolio summary section is present with Total Invested and Expected Returns cards",
+        "Page is responsive"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Build the Contact page with a simple form containing fields: Name, Company, Email, Phone, and Message. Include a submit button. On submission, show a success confirmation message. No backend integration required; form submission is simulated on the frontend.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "CONTACT PAGE",
+          "Name",
+          "Company",
+          "Email",
+          "Phone",
+          "Message"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form renders all five fields: Name, Company, Email, Phone, Message",
+        "Submit button is present",
+        "A success message is shown after form submission",
+        "Form is responsive"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Apply a consistent blue and white fintech visual theme across the entire site. Use a deep navy/royal blue as the primary brand colour and white as the background. Use rounded cards with soft drop shadows throughout. Apply modern, professional typography with clear visual hierarchy. Include subtle, smooth CSS animations (fade-ins, slide-ups on scroll or mount) that feel professional rather than flashy. Include a footer with the FreightFlow Capital logo, brief tagline, and page links.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Blue + white fintech theme",
+          "Minimal and professional",
+          "Rounded cards",
+          "Soft shadows",
+          "Modern typography",
+          "Fully responsive",
+          "No template feel",
+          "Clean animations"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Blue and white colour palette is used consistently across all pages",
+        "Cards use rounded corners and soft drop shadows",
+        "Typography is clean and professional with clear hierarchy",
+        "Subtle animations are present on key sections",
+        "Footer is present on all pages",
+        "Site is fully responsive across mobile, tablet, and desktop breakpoints"
+      ]
+    }
+  ],
+  "constraints": [
+    "No real backend logic or database — all data must be simulated on the frontend",
+    "Do not edit any immutable frontend paths (hooks, main.tsx, ui components)",
+    "Motoko backend file should remain minimal; no complex data models required"
+  ],
+  "nonGoals": [
+    "Real authentication or login system",
+    "Real invoice upload or file processing",
+    "GST API or FASTag API integration",
+    "Payment gateway integration",
+    "Real-time data or WebSocket connections",
+    "NBFC regulatory compliance implementation"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract dark navy and electric blue network/data flow illustration representing AI and logistics intelligence, wide landscape format (hero-bg.dim_1600x900.png)",
+      "Minimalist FreightFlow Capital logo mark — stylised truck or freight wave icon in white on transparent background (logo-icon.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "FreightFlow Capital — AI-Powered Fintech Website",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a multi-page React application with five pages (Home, AI Risk Engine, Fleet Owner Dashboard, Investor, Contact) with client-side routing and persistent navigation",
+      "acceptanceCriteria": [
+        "Navigation bar is present on all pages with logo and page links",
+        "All five pages are accessible via navigation",
+        "Active page is visually highlighted in the nav",
+        "Navigation is fully responsive with a hamburger menu on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add React Router with routes for Home (/), AI Risk Engine (/ai-risk-engine), Fleet Owner Dashboard (/fleet-dashboard), Investor (/investor), and Contact (/contact) pages. Set up the routing structure with a persistent layout wrapper."
+        },
+        {
+          "path": "frontend/src/components/layout/Navigation.tsx",
+          "operation": "create",
+          "description": "Create a persistent top navigation bar component displaying the FreightFlow Capital logo (using frontend/public/assets/generated/logo-icon.dim_200x200.png) and links to all five pages. Implement active page highlighting using React Router's NavLink. Include responsive design with a hamburger menu for mobile viewports."
+        },
+        {
+          "path": "frontend/src/components/layout/Footer.tsx",
+          "operation": "create",
+          "description": "Create a footer component displaying the FreightFlow Capital logo, a brief tagline, and links to all pages. Ensure consistent styling with the blue and white theme."
+        },
+        {
+          "path": "frontend/src/components/layout/Layout.tsx",
+          "operation": "create",
+          "description": "Create a Layout component that wraps all pages with the Navigation component at the top and Footer component at the bottom. Use React Router's Outlet to render page content."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create the Home page component shell. This will be populated with sections in REQ-2."
+        },
+        {
+          "path": "frontend/src/pages/AIRiskEngine.tsx",
+          "operation": "create",
+          "description": "Create the AI Risk Engine page component shell. This will be populated with content in REQ-3."
+        },
+        {
+          "path": "frontend/src/pages/FleetDashboard.tsx",
+          "operation": "create",
+          "description": "Create the Fleet Owner Dashboard page component shell. This will be populated with demo UI in REQ-4."
+        },
+        {
+          "path": "frontend/src/pages/Investor.tsx",
+          "operation": "create",
+          "description": "Create the Investor page component shell. This will be populated with content in REQ-5."
+        },
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "create",
+          "description": "Create the Contact page component shell. This will be populated with the form in REQ-6."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build the Home page with Hero, Problem, Solution Flow, AI Risk Intelligence, and Unit Economics sections",
+      "acceptanceCriteria": [
+        "Hero section displays correct headline, subtext, and both CTA buttons",
+        "Problem section is present with content about 60–90 day payment delays",
+        "Solution flow is displayed as a stepped visual sequence with four stages",
+        "AI Risk Intelligence section shows a three-layer vertical flow diagram",
+        "Five data input cards are shown under the AI Risk section",
+        "Unit Economics section visually displays the 5-3-2 model with three cards",
+        "All sections are responsive and render correctly on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Implement the complete Home page with five ordered sections: (1) Hero section with headline 'AI-Powered Working Capital for India's Logistics Backbone', subtext about instant liquidity, and two CTA buttons ('Get Instant Liquidity' linking to /fleet-dashboard and 'Become an Investor' linking to /investor). Use frontend/public/assets/generated/hero-bg.dim_1600x900.png as the hero background image. (2) Problem section explaining 60–90 day payment delays and immediate cash needs. (3) Solution Flow section with horizontal visual flow showing four stages: Upload Invoice → AI Validation → Instant Disbursal → Settlement. (4) AI Risk Intelligence section with vertical three-layer flow diagram (Data Layer → ML Processing Layer → Dynamic Credit Score) and five explanatory cards for FASTag activity, Fuel purchase tracking, GPS route verification, Invoice–payer validation, and Payment delay prediction. (5) Unit Economics section with three cards displaying the 5-3-2 model: 5% platform fee, 3% investor yield, 2% platform net margin."
+        },
+        {
+          "path": "frontend/src/components/home/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create the Hero section component with headline, subtext, two CTA buttons, and background image integration. Reference frontend/public/assets/generated/hero-bg.dim_1600x900.png as a static asset. Ensure responsive design and proper button styling."
+        },
+        {
+          "path": "frontend/src/components/home/ProblemSection.tsx",
+          "operation": "create",
+          "description": "Create the Problem section component explaining the 60–90 day payment delay challenge faced by small fleet owners and the immediate cash needs for operational costs."
+        },
+        {
+          "path": "frontend/src/components/home/SolutionFlowSection.tsx",
+          "operation": "create",
+          "description": "Create the Solution Flow section component with a horizontal visual flow diagram showing four stages: Upload Invoice → AI Validation → Instant Disbursal → Settlement. Use icons and arrows for visual clarity."
+        },
+        {
+          "path": "frontend/src/components/home/AIRiskSection.tsx",
+          "operation": "create",
+          "description": "Create the AI Risk Intelligence section component with a vertical flow diagram showing three layers (Data Layer → ML Processing Layer → Dynamic Credit Score) and five data input cards below for FASTag activity, Fuel purchase tracking, GPS route verification, Invoice–payer validation, and Payment delay prediction."
+        },
+        {
+          "path": "frontend/src/components/home/UnitEconomicsSection.tsx",
+          "operation": "create",
+          "description": "Create the Unit Economics section component with three visual cards displaying the 5-3-2 model: 5% platform fee, 3% investor yield, 2% platform net margin. Use clear typography and visual hierarchy."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build the AI Risk Engine page with hero, data ingestion pipeline, real-time scoring, and fraud detection sections",
+      "acceptanceCriteria": [
+        "Page has a clear header and purpose statement",
+        "Data ingestion pipeline is visualised as a flow or diagram",
+        "Sections for anomaly detection, fraud prevention, and delay prediction are present",
+        "Page is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AIRiskEngine.tsx",
+          "operation": "modify",
+          "description": "Implement the AI Risk Engine page with: (1) Hero/header section explaining the AI-powered underwriting system. (2) Data ingestion pipeline visual showing sources (FASTag, Fuel, GPS, GST/Invoice data) flowing into the ML engine. (3) Real-time scoring section explaining dynamic credit score calculation. (4) Cards or sections covering anomaly detection, fraud prevention logic, and payment delay prediction model. Use icons, flow diagrams, and descriptive text for visual richness."
+        },
+        {
+          "path": "frontend/src/components/ai-risk/DataPipelineSection.tsx",
+          "operation": "create",
+          "description": "Create the data ingestion pipeline visual component showing FASTag, Fuel, GPS, and GST/Invoice data sources flowing into the ML engine. Use icons and flow arrows for clarity."
+        },
+        {
+          "path": "frontend/src/components/ai-risk/ScoringSection.tsx",
+          "operation": "create",
+          "description": "Create the real-time scoring section component explaining how the dynamic credit score is calculated in real-time."
+        },
+        {
+          "path": "frontend/src/components/ai-risk/FraudPreventionSection.tsx",
+          "operation": "create",
+          "description": "Create a section with cards covering anomaly detection, fraud prevention logic, and payment delay prediction model. Use descriptive text and icons."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build the Fleet Owner Dashboard as a demo UI with simulated invoice upload, AI scoring, status tracker, and transaction history",
+      "acceptanceCriteria": [
+        "Upload Invoice button is present and triggers a simulated scoring flow",
+        "A risk score (0–100) is displayed after the simulation with an animation",
+        "Status tracker shows three stages with the active stage highlighted",
+        "Active funded amount card displays a simulated value",
+        "Transaction history table renders at least five simulated rows",
+        "Dashboard layout is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/FleetDashboard.tsx",
+          "operation": "modify",
+          "description": "Implement the Fleet Owner Dashboard demo UI with: (1) 'Upload Invoice' button triggering a simulated AI scoring animation that displays a randomly generated risk score (0–100) after a brief loading state. (2) Status tracker showing invoice lifecycle stages (Submitted → Approved → Disbursed) with the current stage highlighted. (3) Summary card showing active funded amount (simulated static or random value). (4) Transaction history table with at least five simulated rows showing invoice ID, amount, risk score, status, and date. All data is simulated on the frontend with no backend calls."
+        },
+        {
+          "path": "frontend/src/components/dashboard/UploadInvoiceButton.tsx",
+          "operation": "create",
+          "description": "Create the Upload Invoice button component that triggers a simulated scoring flow with loading state and displays a randomly generated risk score (0–100) with animation."
+        },
+        {
+          "path": "frontend/src/components/dashboard/StatusTracker.tsx",
+          "operation": "create",
+          "description": "Create the status tracker component showing three stages (Submitted → Approved → Disbursed) with visual highlighting of the current active stage."
+        },
+        {
+          "path": "frontend/src/components/dashboard/ActiveFundedCard.tsx",
+          "operation": "create",
+          "description": "Create the active funded amount summary card component displaying a simulated static or random value."
+        },
+        {
+          "path": "frontend/src/components/dashboard/TransactionHistoryTable.tsx",
+          "operation": "create",
+          "description": "Create the transaction history table component with at least five simulated rows showing invoice ID, amount, risk score, status, and date columns. Generate realistic simulated data on component mount."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Build the Investor page with simulated invoice listings and portfolio summary",
+      "acceptanceCriteria": [
+        "At least four simulated invoice listing cards are displayed",
+        "Each card shows amount, risk score, yield percentage, duration, and an Invest button",
+        "Invest button shows a simulated confirmation or 'Invested' state on click",
+        "Portfolio summary section is present with Total Invested and Expected Returns cards",
+        "Page is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Investor.tsx",
+          "operation": "modify",
+          "description": "Implement the Investor page with: (1) Listing section showing at least four available invoice opportunity cards, each displaying invoice amount, risk score, expected yield (12–14%), duration (60–90 days), and an 'Invest' button that triggers a simulated confirmation state. (2) Portfolio summary section with cards showing Total Invested and Expected Returns. All data is simulated on the frontend."
+        },
+        {
+          "path": "frontend/src/components/investor/InvoiceListingCard.tsx",
+          "operation": "create",
+          "description": "Create the invoice listing card component displaying amount, risk score, expected yield percentage, duration, and an Invest button. Implement simulated confirmation state change on button click."
+        },
+        {
+          "path": "frontend/src/components/investor/PortfolioSummary.tsx",
+          "operation": "create",
+          "description": "Create the portfolio summary section component with two cards: Total Invested and Expected Returns, displaying simulated values."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Build the Contact page with a simple form and simulated submission",
+      "acceptanceCriteria": [
+        "Form renders all five fields: Name, Company, Email, Phone, Message",
+        "Submit button is present",
+        "A success message is shown after form submission",
+        "Form is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "modify",
+          "description": "Implement the Contact page with a form containing five fields (Name, Company, Email, Phone, Message) and a submit button. On submission, show a success confirmation message. Form submission is simulated on the frontend with no backend integration."
+        },
+        {
+          "path": "frontend/src/components/contact/ContactForm.tsx",
+          "operation": "create",
+          "description": "Create the contact form component with Name, Company, Email, Phone, and Message fields. Include form validation and a submit button that shows a success message after simulated submission."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Apply consistent blue and white fintech theme, modern typography, rounded cards, subtle animations, and responsive design across the entire site",
+      "acceptanceCriteria": [
+        "Blue and white colour palette is used consistently across all pages",
+        "Cards use rounded corners and soft drop shadows",
+        "Typography is clean and professional with clear hierarchy",
+        "Subtle animations are present on key sections",
+        "Footer is present on all pages",
+        "Site is fully responsive across mobile, tablet, and desktop breakpoints"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define the global fintech theme with deep navy/royal blue as primary brand colour and white as background. Set up modern, professional typography with clear hierarchy. Include CSS custom properties for consistent colour palette and spacing. Add base styles for smooth animations (fade-ins, slide-ups)."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind with the blue and white fintech colour palette (deep navy/royal blue as primary). Set up theme extensions for rounded cards, soft drop shadows, and typography scale. Configure responsive breakpoints for mobile, tablet, and desktop."
+        },
+        {
+          "path": "frontend/src/styles/animations.css",
+          "operation": "create",
+          "description": "Create a dedicated stylesheet for subtle, professional CSS animations including fade-ins, slide-ups on scroll or mount, and transition utilities. Keep animations smooth and non-flashy."
+        }
+      ]
+    }
+  ]
+}
